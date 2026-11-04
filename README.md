@@ -22,3 +22,8 @@
 
 الموسوعة الإلكترونية — 0926590450  
 طرابلس، شارع الكندي أمام فندق السفير.
+
+
+## Afterglow Web — 2026-11-04
+
+Added isolated Afterglow support for PS4 14.00 while preserving the existing yellow Arabic design and all previous runtime files. See [integration details](docs/AFTERGLOW.md).
