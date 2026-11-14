@@ -27,3 +27,13 @@
 ## Afterglow Web — 2026-11-04
 
 Added isolated Afterglow support for PS4 14.00 while preserving the existing yellow Arabic design and all previous runtime files. See [integration details](docs/AFTERGLOW.md).
+
+## PS4 14.02 and automatic GoldHEN — 2026-11-14
+
+The host automatically detects the firmware, saves its offline files on the first visit, then starts GoldHEN without install or launch clicks. Earlier firmware keeps its existing engine and payload bytes. Each firmware cache group has an independent revision marker. Downloads and updates finish before an engine is loaded; a cache error stops the attempt and displays a retry control.
+
+PS4 14.02 uses the isolated `webkitty/` route, pinned to ArabPixel/WebKitty commit `8c8ee71bc7622dcb80713889029d6a16c8a269ab`, with its unmodified six engine modules and GoldHEN v2.4b18.14. See `webkitty/UPSTREAM.json`, source headers and licenses. No runtime assets are fetched from another shop's site. The existing shop artwork, colors, contact information and older firmware routes are preserved.
+
+Open the main site URL online for the first save. If Application Cache is unavailable, the host can run online without claiming offline support. Completed/restored 14.xx attempts wait for a fresh visit to the main URL before another attempt. Physical PS4 execution has not been tested in this development environment.
+
+Verification: `node tools/verify-host.mjs`.

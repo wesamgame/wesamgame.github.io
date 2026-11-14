@@ -1,0 +1,13 @@
+{
+  "base_commit": "d608eac3ef9721033588e05bf19a12d2c19f810a",
+  "preserved_original_files": 126,
+  "brand": "الموسوعة الإلكترونية",
+  "brand_assets": [
+    "assets/repair-poster-centered.jpg",
+    "assets/repair-poster-centered.css",
+    "assets/mosgame-mark.svg",
+    "assets/mosgame.css",
+    "assets/games-gold.jpg"
+  ],
+  "expected_repo": "wesamgame-ly/wesamgame-ly.github.io"
+}

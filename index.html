@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#080909">
-<meta name="site-version" content="wesam-repair-v5-afterglow">
+<meta name="site-version" content="mos-multifw-auto-v7-20261114">
 <title>الموسوعة الإلكترونية | PlayStation · Xbox · Goldhen</title>
 <meta name="description" content="الموسوعة الإلكترونية — صيانة جميع أجهزة PlayStation وXbox وتنزيل جميع ألعابها، وتشغيل Goldhen لأجهزة PlayStation 4 المتوافقة. طرابلس، شارع الكندي أمام فندق السفير. 0926590450.">
 <link rel="icon" href="assets/mosgame-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/repair-poster-centered.css">
+<style>[hidden]{display:none!important}.run[role="status"]{cursor:default;pointer-events:none}</style>
 </head>
 <body>
 <main class="page">
@@ -16,11 +17,12 @@
 <div class="art">
 <img class="poster-image" src="assets/repair-poster-centered.jpg" width="1672" height="941" alt="الموسوعة الإلكترونية — صيانة جميع أجهزة PlayStation وXbox وتنزيل جميع ألعابها. تصميم أسود وأصفر مع أجهزة الألعاب وشخصياتها." fetchpriority="high">
 <h1 class="sr-only" id="shop-title">الموسوعة الإلكترونية</h1>
-<p class="sr-only">صيانة جميع أجهزة PlayStation وXbox وتنزيل جميع ألعابها. Goldhen 2.4b18.12 لأجهزة PlayStation 4.</p>
+<p class="sr-only">صيانة جميع أجهزة PlayStation وXbox وتنزيل جميع ألعابها. GoldHEN لأجهزة PlayStation 4 المدعومة حتى 14.02.</p>
 <a class="image-phone" href="tel:0926590450" aria-label="اتصل بالموسوعة الإلكترونية على 0926590450"></a>
 <a class="image-address" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A%20%D8%A3%D9%85%D8%A7%D9%85%20%D9%81%D9%86%D8%AF%D9%82%20%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1" target="_blank" rel="noopener noreferrer" aria-label="افتح الموقع في الخرائط: طرابلس، شارع الكندي أمام فندق السفير"></a>
 </div>
-<button id="run" class="run" type="button" disabled aria-describedby="msgs cache"><span id="run-label">تشغيل Goldhen</span><span class="button-symbol" aria-hidden="true">×</span></button>
+<div role="status" id="run" class="run"><span id="run-label">التشغيل التلقائي</span><span class="button-symbol" aria-hidden="true">↻</span></div>
+<button id="retry" class="run" type="button" hidden>إعادة المحاولة</button>
 </section>
 <section class="status-panel" aria-label="حالة تشغيل Goldhen">
 <div class="console-info" aria-live="polite" aria-atomic="true">
@@ -30,48 +32,15 @@
 </div>
 <details class="firmware-details">
 <summary>إصدارات النظام المدعومة <span aria-hidden="true">＋</span></summary>
-<div class="firmwares" aria-label="نطاقات إصدارات النظام"><bdi>7.00–8.52</bdi><bdi>9.00–9.60</bdi><bdi>10.00–11.02</bdi><bdi>11.50–12.02</bdi><bdi>12.50–13.00</bdi><bdi>13.02–13.52</bdi><bdi>14.00 • Afterglow</bdi></div>
-<p class="launch-hint">اضغط زر × بعد ظهور «جاهز». احفظ الملفات أول مرة للتشغيل دون اتصال. إصدار 14.00 يعمل عبر Afterglow التجريبي.</p>
+<div class="firmwares" aria-label="نطاقات إصدارات النظام"><bdi>7.00–8.52</bdi><bdi>9.00–9.60</bdi><bdi>10.00–11.02</bdi><bdi>11.50–12.02</bdi><bdi>12.50–13.00</bdi><bdi>13.02–13.52</bdi><bdi>14.00 / 14.02 • Afterglow / WebKitty</bdi></div>
+<p class="launch-hint">افتح الرابط وانتظر فقط. يُكتشف الإصدار وتُحفظ الملفات ويبدأ GoldHEN تلقائيًا. أبقِ الإنترنت متصلًا في أول زيارة حتى اكتمال الحفظ.</p>
 </details>
 <noscript><p class="bad">فعّل JavaScript في المتصفح لإظهار حالة جهازك.</p></noscript>
 </section>
 <footer class="mobile-contact"><a class="phone" href="tel:0926590450"><span aria-hidden="true">☎</span> <b dir="ltr">0926590450</b></a><a class="address" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%B7%D8%B1%D8%A7%D8%A8%D9%84%D8%B3%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%83%D9%86%D8%AF%D9%8A%20%D8%A3%D9%85%D8%A7%D9%85%20%D9%81%D9%86%D8%AF%D9%82%20%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1" target="_blank" rel="noopener noreferrer">طرابلس، شارع الكندي أمام فندق السفير</a></footer>
 </main>
-<script>
-(function(){
-  var msgsEl=document.getElementById("msgs"),detEl=document.getElementById("det"),cacheEl=document.getElementById("cache"),runEl=document.getElementById("run"),runLabelEl=document.getElementById("run-label"),launched=false;
-  window.msgs=msgsEl;
-  function setMessage(t,c){msgsEl.textContent=t;msgsEl.className=c||""} function setCache(t,ok){cacheEl.textContent=t;cacheEl.className=ok?"cacheok":""}
-  function arm(label){runLabelEl.textContent=label;runEl.disabled=false;try{runEl.focus()}catch(e){}} function disarm(label){runLabelEl.textContent=label;runEl.disabled=true}
-  function routeFor(fw){
-    if(fw===14.00)return{page:"afterglow/index.html",label:"تشغيل Goldhen — Afterglow"};
-    if(fw>=7.00&&fw<=8.52)return{cache:"cache700.html",src:"700/alert.js",module:true};
-    if(fw>=9.00&&fw<=9.60)return{cache:"cache900.html",src:"900/alert.js",module:true};
-    if(fw>=10.00&&fw<=11.02)return{cache:"cachecss.html",src:"css/main.js",css:true};
-    if(fw>=11.50&&fw<=12.02)return{cache:"cacheslopkit.html",src:"slopkit/chain_lapse.js",module:true};
-    if(fw>=12.50&&fw<=13.00)return{cache:"cacheslopkit.html",src:"slopkit/chain_poops.js",module:true};
-    if(fw>=13.02&&fw<=13.52)return{cache:"cacheslopkit.html",src:"slopkit/jb.js?v=19",module:true};
-    return null;
-  }
-  function loadExploit(route){
-    setMessage("جارٍ تشغيل Goldhen... لا تغلق الصفحة","warn");setCache("تم اختيار المحرك المناسب لإصدار جهازك.",true);
-    var script=document.createElement("script");if(route.module)script.type="module";script.src=route.src;
-    script.onerror=function(){launched=false;setMessage("تعذر تحميل ملفات التشغيل — امسح بيانات المتصفح وثبّت التخزين من جديد","bad");arm("إعادة المحاولة")};
-    if(route.css)script.onload=function(){setTimeout(function(){doJb()},500)};document.head.appendChild(script);
-  }
-  var match=navigator.userAgent.match(/PlayStation 4[ \/]([\d.]+)/i),firmwareText=match?match[1]:"غير معروف",firmware=match?parseFloat(firmwareText):NaN,route=match?routeFor(firmware):null;
-  detEl.innerHTML="إصدار النظام <b>"+firmwareText+"</b>"+(route?" &nbsp;•&nbsp; <b>مدعوم</b>":" &nbsp;•&nbsp; غير مدعوم");
-  if(!match){setMessage("افتح هذا الرابط من متصفح جهاز PlayStation 4","warn");setCache("سيتم اكتشاف الإصدار واختيار المحرك تلقائيًا.",false);disarm("تشغيل Goldhen");return}
-  if(!route){setMessage("الإصدار "+firmwareText+" غير مدعوم في هذه الحزمة","bad");setCache("النطاقات المدعومة موضحة أعلى الزر.",false);disarm("إصدار غير مدعوم");return}
-  if(route.page){setMessage("تم اكتشاف الإصدار "+firmwareText+" — جاهز","ok");setCache("Afterglow • GoldHEN • نسخة تجريبية",true);arm(route.label);runEl.addEventListener("click",openAfterglow,false);window.addEventListener("keydown",function(e){if(e&&(e.keyCode===13||e.keyCode===32))openAfterglow()},false);function openAfterglow(){if(runEl.disabled||launched)return;launched=true;disarm("جارٍ فتح Afterglow...");location.href=route.page}return}
-  var cacheReady=false;try{cacheReady=localStorage.getItem("multifw-cache-v2")==="1"}catch(e){}
-  setMessage("تم اكتشاف الإصدار "+firmwareText+" — جاهز","ok");
-  if(window.applicationCache&&window.applicationCache.status!==0&&cacheReady){setCache("ملفات إصدارك محفوظة — يمكن التشغيل دون اتصال",true);arm("تشغيل Goldhen")}
-  else{setCache("يلزم حفظ ملفات إصدارك في الزيارة الأولى.",false);arm("تثبيت الملفات")}
-  function fire(){if(runEl.disabled||launched)return;launched=true;disarm("جارٍ التشغيل...");if(!window.applicationCache||window.applicationCache.status===0||!cacheReady){setMessage("جارٍ فتح صفحة تثبيت ملفات إصدارك...","warn");location.replace(route.cache);return}loadExploit(route)}
-  runEl.addEventListener("click",fire,false);window.addEventListener("keydown",function(e){if(!runEl.disabled&&(!e||e.keyCode===13||e.keyCode===32))fire()},false);
-})();
-</script><script>
+<script src="auto-cache.js"></script>
+<script src="host.js"></script><script>
 // Translate visible engine status messages without changing the original engine files.
 (function(){
   var status=document.getElementById("msgs");
